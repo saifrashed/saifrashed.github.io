@@ -11,9 +11,9 @@ description: Programming has evolved over time, from low-level machine language 
 
 Sometimes I feel like a human API, passing inputs and outputs between different models to reach a goal. I catch myself writing more questions and requirements than actual code. Still, I do it, because it feels fast, and often the result is right in one go. Maybe if I do it myself it is more effective, I have more control this way: only I know what I mean, while a copilot agent may interpret me differently every time. 
 
-Change is part of this field. Of course, this is a natural process. Take the introduction of compilers. According to IBM, a compiler is a computer program that converts code from a source language into a target language while preserving the program's functionality. It does this deterministically: you give it input and it always generates the same output, and that output behaves just like the source.
+Change is part of this field. Of course, this is a natural process. Take the introduction of compilers, a program that converts code from a source language into a target language while preserving the program's functionality. It does this deterministically: you give it input and it always generates the same output, and that output behaves just like the source.
 
-Large language models don't do this. They translate natural language, which is ambiguous, and they do this probabilistically.
+In the contrary, Large language models translate natural language, which is ambiguous, probabilistically.
 
 That ambiguity is the core of this issue. Natural language sits higher in level of abstraction than any formal language, but it pays for that with vague words and sentences that allow multiple interpretations. A sentence cannot be mechanically proven right or wrong when it can be read in several ways. What large language models show is that interpretation, while not exact, can be approximated probabilistically. And that turns out to be good enough.
 
