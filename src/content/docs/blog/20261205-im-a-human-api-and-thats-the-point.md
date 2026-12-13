@@ -1,6 +1,6 @@
 ---
-title: I'm a human API, and that's the point.
-description: Programming has evolved over time, from low-level machine language to increasingly expressive, higher-level programming languages. A pattern emerges, software development relies on increasingly abstract tools, and the evolution of agents seems to follow the same trajectory.
+title: Title unknown
+description: Description unknown
 ---
 
 5 December, 2026
