@@ -29,7 +29,7 @@ Blog posts are `.md` or `.mdx` files in `src/content/docs/blog/`. Each file is e
 | `npm run preview` | Preview your build locally                  |
 
 
-
-
 # Topics
 Applying system thinking on fail fast
+Why innovation is a bottom-up process
+Centralised tooling stops growth
