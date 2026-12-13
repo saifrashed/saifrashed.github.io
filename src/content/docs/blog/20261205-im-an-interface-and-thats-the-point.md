@@ -1,6 +1,6 @@
 ---
 title: I'm an interface, and thats the point.
-description: The feeling of passing information between different models feels unsettling, well it is because we were settled on a notion of what software engineering was supposed to be when we started in the field, but that shift to more human readable forms of software development is a recurring theme.
+description: The feeling of passing information between different models feels unsettling. As engineers we were settled on a notion of what software engineering was supposed to be when we started in this field, but that shift to a more human readable form of software development is a recurring theme.
 ---
 
 5 December, 2026
@@ -14,7 +14,7 @@ Change is inherently part of this field, because the problems we try to solve ch
 Natural language sits higher in level of abstraction than any formal language, and what it gains in getting closer to human intent, it pays for with vague words and sentences that allow multiple interpretations. A sentence cannot be mechanically proven right or wrong when it can be read in several ways. What these models do show is that interpretation, while not exact, can be approximated. And that turns out to be good enough, for most things. An large language model is not a compiler, but it plays a similar role. It raises the level of abstraction. And as we saw earlier, we have been here before. The use of artificial intelligence in software engineering looks like the next step in that shift towards human intent, but there is a difference. Compilers made writing assembly largely unnecessary, whereas large language models seem to turn programming languages themselves into an intermediate step.
 
 <figure style="margin: 2rem 0; text-align: center;">
-  <img src="/assets/im-a-human-api-and-thats-the-point/illustration.png" alt="Cover images" style="max-width: 100%; height: auto; border-radius: 8px;" />
+  <img src="/assets/im-an-interface-and-thats-the-point/illustration.png" alt="Cover images" style="max-width: 100%; height: auto; border-radius: 8px;" />
 </figure>
 
 The fact that engineers use models to write code can also be seen as a transfer of control to the model in order to raise software development to a new level. Knowing how to write code is in itself not a reason alone to keep doing it. Artificial intelligence makes software more accessible for a larger group of people and lowers the cost of making it across the board. The shift towards human intent, and away from the specifics create more room for engineers to focus on the *why* instead of the how. Therefore, the hard part of the future may not be in generating code, but stating clearly what we want.
