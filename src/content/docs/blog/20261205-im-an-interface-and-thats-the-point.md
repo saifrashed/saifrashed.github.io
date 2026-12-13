@@ -5,10 +5,6 @@ description: The feeling of passing information between different models feels u
 
 5 December, 2026
 
-<!-- <figure style="margin: 2rem 0; text-align: center;">
-  <img src="/assets/im-a-human-api-and-thats-the-point/cover.jpg" alt="Cover images" style="max-width: 100%; height: auto; border-radius: 8px;" />
-</figure> -->
-
 Sometimes I feel like an interface, passing inputs and outputs between models to get the job done. More often than not I spend my time formulating requirements opposed to writing code. Still, I do it, because it feels fast, and occasionally the model correctly infers an one-hit result. That must've been a show of my ingenious prompting, and just like an addict chasing his next high, I strike my keyboard in a search for the next wonder, but in vain, the devil is in the details, and during these moments I catch myself spending a majority of my time writing corrective prompts to steer the model, and repeatedly wandering off to a recurring thought: Why would I delegate it to a model, I know how to code, is having control not more important than speed?
 
 When early programmers studied assembly textbooks to code their programs, the utility of their intimate machine-level understanding slowly faded away with the advent of higher level human readable programming languages, such as C. And with that incremental delegation of lower level decisions to the compiler came with it a gradual transfer of control, away from the engineer, and towards these intricate translators. It is easy to imagine that early engineers examined compiler generated assembly and thought to themselves: "I could do that better." Yet in the early '70s, Dennis Ritchie's C made it possible for a broader group of engineers to construct, in a human-readable form, how a program should behave, and writing assembly became the compiler's job.
