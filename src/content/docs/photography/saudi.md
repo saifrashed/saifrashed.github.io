@@ -1,5 +1,5 @@
 ---
-title: Saudi Arabia
+title: Saudi
 ---
 
 <div class="masonry-gallery">
